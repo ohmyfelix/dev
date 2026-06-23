@@ -18,17 +18,7 @@
 Website 🚀 <a href="https://contributte.org">contributte.org</a> | Contact 👨🏻‍💻 <a href="https://f3l1x.io">f3l1x.io</a> | Twitter 🐦 <a href="https://twitter.com/contributte">@contributte</a>
 </p>
 
-## Usage
-
-To install latest version of `contributte/dev` use [Composer](https://getcomposer.org).
-
-```bash
-composer require contributte/dev
-```
-
-## Documentation
-
-For details on how to use this package, check out our [documentation](.docs).
+Development helpers and shortcuts for Nette and Tracy projects.
 
 ## Versions
 
@@ -37,6 +27,36 @@ For details on how to use this package, check out our [documentation](.docs).
 | dev         | `^0.6`  | `master` | 4.0+  | `>=8.2` |
 | stable      | `^0.5`  | `master` | 3.1+  | `>=8.1` |
 
+## Installation
+
+To install latest version of `contributte/dev` use [Composer](https://getcomposer.org).
+
+```bash
+composer require contributte/dev
+```
+
+## Usage
+
+The package registers several global development shortcuts through Composer autoloading.
+
+```php
+ * @function d - dump;
+ * @function dd - dump; die;
+ * @function ed - echo; die;
+ * @function fd - foreach dump;
+ * @function fdd - foreach dump; die;
+ * @function td - table dump;
+ * @function tdd - table dump; die;
+ * @function bd - barDump;
+ * @function wc - where called (backtrace)
+ * @function ss - convert to shortcut;
+ * @function e - show debug bar;
+ * @function l - log message
+ * @function erd - throw error and dump parameters
+ * @function c - return instance
+ * @function cl - clone instance
+ * @function callback - call object method
+```
 
 ## Development
 
