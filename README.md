@@ -39,24 +39,24 @@ composer require contributte/dev
 
 The package registers several global development shortcuts through Composer autoloading.
 
-```php
- * @function d - dump;
- * @function dd - dump; die;
- * @function ed - echo; die;
- * @function fd - foreach dump;
- * @function fdd - foreach dump; die;
- * @function td - table dump;
- * @function tdd - table dump; die;
- * @function bd - barDump;
- * @function wc - where called (backtrace)
- * @function ss - convert to shortcut;
- * @function e - show debug bar;
- * @function l - log message
- * @function erd - throw error and dump parameters
- * @function c - return instance
- * @function cl - clone instance
- * @function callback - call object method
-```
+| Shortcut | Description |
+|----------|-------------|
+| `d` | Dump value |
+| `dd` | Dump value and terminate |
+| `ed` | Echo value and terminate |
+| `fd` | Dump values in a foreach loop |
+| `fdd` | Dump values in a foreach loop and terminate |
+| `td` | Dump table |
+| `tdd` | Dump table and terminate |
+| `bd` | Dump value to Tracy bar |
+| `wc` | Show where the call came from (backtrace) |
+| `ss` | Convert value to shortcut |
+| `e` | Show debug bar |
+| `l` | Log message |
+| `erd` | Throw error and dump parameters |
+| `c` | Return instance |
+| `cl` | Clone instance |
+| `callback` | Call object method |
 
 ## Development
 
